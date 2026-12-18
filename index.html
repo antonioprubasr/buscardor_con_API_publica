@@ -3,15 +3,39 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Consejos desde una API</title>
+  <title>Un consejito de un conejito</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <main class="tarjeta">
-    <h1>Consejo del momento</h1>
-    <p id="consejo" class="consejo">Haz clic en el botón para pedir un consejo.</p>
+    <div class="conejito-wrap" aria-hidden="true">
+      <div id="conejito" class="conejito">🐰</div>
+    </div>
+
+    <h1>Un consejito de un conejito</h1>
+
+    <div id="caja-consejo" class="caja-consejo">
+      <p id="consejo" class="consejo">
+        Toca el botón de abajo y el conejito te traerá un consejito fresquito.
+      </p>
+    </div>
+
     <p id="estado" class="estado"></p>
-    <button id="btn-pedir" type="button">Pedir consejo</button>
+
+    <div class="acciones-principales">
+      <button id="btn-pedir" class="btn-principal" type="button">
+        Pedir consejito
+      </button>
+    </div>
+
+    <div class="acciones-secundarias">
+      <button id="btn-copiar" class="btn-secundario copiar" type="button" disabled>
+        📋 Copiar
+      </button>
+      <button id="btn-compartir" class="btn-secundario compartir" type="button" disabled>
+        📤 Compartir
+      </button>
+    </div>
   </main>
 
   <script src="./app.js"></script>
